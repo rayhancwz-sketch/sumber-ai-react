@@ -1,0 +1,30 @@
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{font-family:'Nunito',sans-serif;background:#EEF4FF;color:#1E2A45;-webkit-tap-highlight-color:transparent;overflow-x:hidden;}
+::-webkit-scrollbar{width:3px;}::-webkit-scrollbar-thumb{background:#93C5FD;border-radius:4px;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes slideUp{from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@keyframes floatUp{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes coinPop{0%{opacity:0;transform:translateY(0) scale(.5)}40%{opacity:1;transform:translateY(-36px) scale(1.25)}100%{opacity:0;transform:translateY(-70px) scale(.9)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.tap{cursor:pointer;transition:transform .14s,box-shadow .14s;user-select:none;}
+.tap:active{transform:scale(.94);}
+/* API Key Modal */
+#api-modal{position:fixed;inset:0;background:linear-gradient(145deg,#1D4ED8,#7C3AED);display:flex;align-items:center;justify-content:center;z-index:9999;padding:20px;}
+#api-modal .box{background:#fff;border-radius:28px;padding:32px 24px;max-width:360px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.25);}
+#api-modal .logo{width:60px;height:60px;border-radius:18px;background:linear-gradient(135deg,#1D4ED8,#06B6D4);display:flex;align-items:center;justify-content:center;font-family:'Exo 2';font-weight:900;font-size:28px;color:#fff;margin:0 auto 16px;}
+#api-modal h2{font-family:'Exo 2';font-weight:900;font-size:20px;color:#1E2A45;margin-bottom:6px;}
+#api-modal p{font-size:12px;color:#6B7280;margin-bottom:20px;line-height:1.6;}
+#api-modal input{width:100%;padding:12px 14px;border:2px solid #DBEAFE;border-radius:14px;font-size:13px;font-family:'Nunito';outline:none;color:#1E2A45;margin-bottom:12px;background:#F8FAFF;}
+#api-modal input:focus{border-color:#3B82F6;}
+#api-modal button{width:100%;padding:14px;background:linear-gradient(135deg,#1D4ED8,#3B82F6,#06B6D4);border:none;border-radius:14px;font-weight:800;font-size:15px;color:#fff;cursor:pointer;font-family:'Nunito';box-shadow:0 6px 16px rgba(37,99,235,.3);}
+#api-modal .skip{margin-top:10px;font-size:11px;color:#9CA3AF;cursor:pointer;text-decoration:underline;}
+#root{height:100%;}
+
